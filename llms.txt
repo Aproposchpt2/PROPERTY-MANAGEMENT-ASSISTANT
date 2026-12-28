@@ -1,0 +1,28 @@
+# Stellar Property Management Assistant
+
+> Stellar Property Management Assistant (PMA) is a 24/7/365 resident Customer Care Center, built by Stellar Intelligent Software Developers (operated by Apropos Group LLC), that answers property-management calls in English and Spanish, opens a tracked case for every incident, and coordinates notifications to property managers and maintenance providers.
+
+PMA answers resident calls at any hour, records the property, unit, issue, urgency and access details, issues a case number before the call ends, and keeps owners, managers, maintenance teams and residents updated through a Management Dashboard and a Tenant Portal as each case moves from report to resolution. Vendor spending is controlled through pre-authorization rules and not-to-exceed approval limits set by the property owner.
+
+## Primary pages
+
+- [Home](https://pma.stellaruc.com/): overview of the Customer Care Center, who benefits, and how a call becomes a resolved case
+- [Features](https://pma.stellaruc.com/features.html): full feature list
+- [Consultation / Intake](https://pma.stellaruc.com/intake.html): request a consultation
+- [Demo request](https://pma.stellaruc.com/demo-request.html): request a live demonstration
+- [Privacy](https://pma.stellaruc.com/privacy.html)
+- [Terms](https://pma.stellaruc.com/terms.html)
+
+## Related Stellar properties
+
+- [Stellar Intelligent Software Developers](https://stellaruc.com) — the parent company site, Customer Engagement Operations Center and full product suite
+- [Stellar Marketing Partner Program](https://sales.stellaruc.com) — referral partner program
+- [Stellar Business Development Agency](https://sbda.stellaruc.com) — contract acquisition and business development
+- [APG AI Academy](https://ai-certprep.stellaruc.com) — AI voice-agent training and certification
+- [Stellar Customer Care Center](https://ccc.stellaruc.com)
+- [Stellar Support Specialist](https://specialist.stellaruc.com)
+- [Business Intelligence as a Service](https://biaas.stellaruc.com)
+
+## Operator
+
+Apropos Group LLC (https://aproposgroupllc.com/)
