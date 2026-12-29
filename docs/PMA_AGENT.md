@@ -4,7 +4,7 @@ Updated 2026-11-17. Keep this file in step with the live agent (rule: every agen
 
 | Item | Value |
 |---|---|
-| ElevenLabs agent | "Property Management Assistant", `agent_4901m5gzk15hfajrapnvb520f9jt` |
+| ElevenLabs agent | "LIVE · PMA Ava, Property Management Assistant (725 201 0584)" (named "Property Management Assistant" until 2026-12-28), `agent_4901m5gzk15hfajrapnvb520f9jt` |
 | Live version | `agtvrsn_4901m7kv7kdxe88bxe43hmh693rx` (main branch `agtbrch_5201m5gzk2e1f69tpygbp2gaxkz9`) |
 | Caller hears | "Desert Ridge Customer Care Center", "Ava" (fictitious property company) |
 | Phone | (725) 201-0584 (language menu first); main line (702) 710-8456 option 2 |
