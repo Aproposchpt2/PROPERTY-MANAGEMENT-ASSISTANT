@@ -27,6 +27,32 @@
 
 # The site publishes the repo root, so internal folders and files are blocked here.
 # These rules come first: the first matching redirect wins.
+# Dec 31, 2026: the public front page moved to stellaruc.com. Everything else on this address stays
+# (APIs, webhooks, admin, manager and tenant pages, intake, privacy, terms).
+[[redirects]]
+  from = "/"
+  to = "https://stellaruc.com/ai-receptionist-property-management"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "https://stellaruc.com/ai-receptionist-property-management"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features"
+  to = "https://stellaruc.com/ai-receptionist-property-management"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features.html"
+  to = "https://stellaruc.com/ai-receptionist-property-management"
+  status = 301
+  force = true
+
 # Retired FlowDesk Pro page (removed 2026-11-07)
 [[redirects]]
   from = "/past-performance.html"
